@@ -1,0 +1,73 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background-color: #F5F2EC;
+    color: #565653;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #DCE5DC;
+    padding: 55px 20px;
+    color: #565653;
+}
+
+header h1 {
+    font-size: 36px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+main {
+    background-color: #FFFFFF;
+    width: 75%;
+    max-width: 850px;
+    margin: 55px auto;
+    padding: 45px;
+    border-radius: 8px;
+    border: 1px solid #EAE5DE;
+}
+
+h2 {
+    color: #8A777B;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+p {
+    color: #686763;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+a {
+    display: inline-block;
+    color: #565653;
+    background-color: #E9D9D8;
+    padding: 12px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    background-color: #DCE5DC;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 90%;
+        padding: 25px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
